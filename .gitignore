@@ -2,3 +2,9 @@ Marvellous/
 python_projects/
 djangobasics/
 .venv/
+
+# Contain SMTP credentials
+Python_Practice_Problems/Email.py
+Python_Practice_Problems/Practice_Questions_33/UserdefinedModule.py
+Python_Practice_Problems/Practice_Questions_34/UserDefinedModule.py
+__pycache__/
